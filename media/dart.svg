@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 160">
+ <defs>
+  <linearGradient id="steel" x2="0" y2="1">
+   <stop stop-color="#111d2d"/><stop offset=".14" stop-color="#99bfd6"/><stop offset=".25" stop-color="#f1fffa"/><stop offset=".46" stop-color="#527187"/><stop offset=".62" stop-color="#101620"/><stop offset=".86" stop-color="#343746"/><stop offset="1" stop-color="#ffcc8f"/>
+  </linearGradient>
+  <linearGradient id="brass" x2="0" y2="1">
+   <stop stop-color="#562a12"/><stop offset=".22" stop-color="#ffdc86"/><stop offset=".29" stop-color="#fffdee"/><stop offset=".45" stop-color="#d68a35"/><stop offset=".73" stop-color="#5e3010"/><stop offset=".96" stop-color="#ffc378"/>
+  </linearGradient>
+  <linearGradient id="red" x2=".9" y2=".35">
+   <stop stop-color="#340906"/><stop offset=".45" stop-color="#a91612"/><stop offset=".78" stop-color="#ed4420"/><stop offset="1" stop-color="#7f0b09"/>
+  </linearGradient>
+  <pattern id="grooves" patternUnits="userSpaceOnUse" width="9" height="34"><rect width="4" height="34" fill="#040716" opacity=".73"/><path d="M5 0v34" stroke="#fff3cc" opacity=".5"/></pattern>
+ </defs>
+ <g transform="translate(0 80)">
+  <path fill="url(#steel)" d="M0 0 88-5v10Z"/>
+  <path fill="url(#brass)" d="M70-6 90-13H203L230-7V7L203 13H90L70 6Z"/>
+  <path fill="url(#steel)" d="M98-14h102v28H98zM226-7 350-4v8L226 7Z"/>
+  <path fill="url(#grooves)" d="M100-14h98v28h-98z"/>
+  <path fill="url(#brass)" d="M125-14h8v28h-8zm44 0h7v28h-7zM232-8h5V8h-5zm9 0h3V8h-3z"/>
+  <path d="M315 0 359-56 427-72 458-4 426 67 361 53Z" fill="url(#red)" stroke="#ffa85e" stroke-width="1.6"/>
+  <path fill="#340a0b" d="m326 0 111-33 17 29L355 22Z"/>
+  <path fill="#ffbe6b" d="m339-14 37-35 36-11-30 20 40-10zm-3 22 50 31 28 9-30-22Z"/>
+  <path fill="#ff582c" d="m314 0 95-19 52 13-38 25Z"/>
+  <path fill="#7a0c0b" d="M314 0h146l-37 19Z"/>
+  <path fill="url(#brass)" d="M311-3 465-2V2L311 3Z"/>
+ </g>
+</svg>
